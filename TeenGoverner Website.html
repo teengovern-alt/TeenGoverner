@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Voice, Your Vote | Civic Learning</title>
+<style>
+:root{--ink:#17233b;--muted:#65718a;--blue:#3157a4;--sky:#eaf0ff;--paper:#f7f8fc;--line:#e3e7f0;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
+header{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{max-width:1120px;margin:auto;padding:15px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-weight:800;letter-spacing:-.5px;font-size:19px}.brand span{color:var(--blue)}
+nav{display:flex;gap:22px;flex-wrap:wrap}nav a{font-size:14px;color:var(--muted);text-decoration:none;font-weight:600}nav a:hover{color:var(--blue)}
+main{max-width:1120px;margin:auto;padding:0 24px}.hero{padding:78px 0 58px;display:grid;grid-template-columns:1.1fr .9fr;gap:45px;align-items:center}
+.eyebrow{color:var(--blue);font-size:12px;letter-spacing:1.7px;font-weight:800;text-transform:uppercase}
+h1{font-size:clamp(40px,6vw,66px);line-height:1.04;letter-spacing:-2.5px;margin:15px 0 20px}
+.lead{font-size:18px;color:var(--muted);max-width:560px}.actions{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 19px;border-radius:9px;background:var(--blue);color:white;text-decoration:none;font-weight:700;font-size:14px}.btn.secondary{background:white;color:var(--ink);border:1px solid var(--line)}
+.hero-card{background:linear-gradient(145deg,#dfe8ff,#f1f4ff);border-radius:22px;padding:25px;min-height:300px;display:flex;flex-direction:column;justify-content:space-between}
+.hero-card .big{font-size:80px;line-height:1}.hero-card h2{font-size:25px;line-height:1.2;margin:12px 0}.hero-card p{color:#53617c;margin:0}
+.section{padding:55px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:25px}.section h2{font-size:32px;letter-spacing:-1px;margin:5px 0}.section-intro{color:var(--muted);max-width:590px;margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:white;border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 5px 18px rgba(28,44,80,.035)}
+.video{aspect-ratio:16/9;background:#e9edf6;border-radius:11px;display:flex;align-items:center;justify-content:center;color:#53617c;margin-bottom:16px;position:relative;overflow:hidden}
+.play{width:48px;height:48px;border-radius:50%;background:white;display:grid;place-items:center;color:var(--blue);font-size:19px;box-shadow:0 4px 14px #1d2b4b20}
+.placeholder{font-size:12px;position:absolute;bottom:10px;left:12px;color:#64718a}
+.tag{font-size:11px;font-weight:800;letter-spacing:1px;color:var(--blue);text-transform:uppercase}
+.card h3{margin:7px 0;font-size:19px}.card p{color:var(--muted);font-size:14px;margin:0 0 14px}.card a{color:var(--blue);font-weight:700;text-decoration:none;font-size:14px}
+.feature{background:var(--ink);color:white;border-radius:20px;padding:35px;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.feature p{color:#c4cce0}.feature .video{background:#2b3958;color:#dce5ff;margin:0}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{padding:20px;border-top:3px solid #b9c9f4;background:white;border-radius:0 0 12px 12px}.number{font-size:12px;color:var(--blue);font-weight:800}
+footer{margin-top:55px;background:#111b30;color:#dce3f3;padding:35px 24px}.footer-inner{max-width:1120px;margin:auto;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer-inner p{color:#aab5ce;font-size:13px;margin:5px 0}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:52px 0 35px}.grid,.steps{grid-template-columns:1fr}.feature{grid-template-columns:1fr;padding:24px}.section-head{display:block}nav{gap:12px}.nav{align-items:flex-start;flex-direction:column}.hero-card{min-height:230px}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+  <div class="brand">YOUR VOICE<span>.</span></div>
+  <nav aria-label="Main navigation">
+    <a href="#home">Home</a><a href="#learn">Lessons</a><a href="#why">Why it matters</a><a href="#participate">Take part</a>
+  </nav>
+</div></header>
+<main>
+<section class="hero" id="home">
+  <div>
+    <div class="eyebrow">Civic learning · Mongolia</div>
+    <h1>Understand your vote. Make your voice count.</h1>
+    <p class="lead">A simple, nonpartisan place for young people to learn how elections work, understand public decisions, and take part in their communities.</p>
+    <div class="actions"><a class="btn" href="#learn">Explore lessons</a><a class="btn secondary" href="#why">Why voting matters</a></div>
+  </div>
+  <div class="hero-card">
+    <div class="big">🗳️</div>
+    <div><div class="eyebrow">Start here</div><h2>Your first vote is a chance to be heard.</h2><p>Learn the basics before making your own informed decision.</p></div>
+  </div>
+</section>
+
+<section class="section" id="learn">
+  <div class="section-head"><div><div class="eyebrow">Learn at your own pace</div><h2>Explore the lessons</h2><p class="section-intro">Short videos and clear explanations to help you understand the choices and responsibilities that come with civic participation.</p></div></div>
+  <div class="grid">
+    <article class="card"><div class="video"><div class="play">▶</div><span class="placeholder">VIDEO PLACEHOLDER · 16:9</span></div><div class="tag">Lesson 01</div><h3>Your First Vote</h3><p>What happens when you turn 18? Learn the basics of voter registration, ballots, and election day in Mongolia.</p><a href="#participate">View lesson →</a></article>
+    <article class="card"><div class="video"><div class="play">▶</div><span class="placeholder">VIDEO PLACEHOLDER · 16:9</span></div><div class="tag">Lesson 02</div><h3>How Parliament Works</h3><p>Discover the role of the State Great Khural, how laws are made, and how public decisions affect everyday life.</p><a href="#participate">View lesson →</a></article>
+    <article class="card"><div class="video"><div class="play">▶</div><span class="placeholder">VIDEO PLACEHOLDER · 16:9</span></div><div class="tag">Lesson 03</div><h3>Think Before You Vote</h3><p>Learn how to compare promises, check information, recognize misinformation, and make independent decisions.</p><a href="#participate">View lesson →</a></article>
+  </div>
+</section>
+
+<section class="section" id="why">
+  <div class="feature">
+    <div><div class="eyebrow" style="color:#b9c9f4">Beyond election day</div><h2>Your voice matters every day.</h2><p>Voting is one way to participate. Asking questions, learning about local issues, joining community discussions, and holding leaders accountable also help shape society.</p><a class="btn" href="#participate">Find ways to participate</a></div>
+    <div class="video"><div class="play">▶</div><span class="placeholder" style="color:#dce5ff">FEATURE VIDEO PLACEHOLDER</span></div>
+  </div>
+</section>
+
+<section class="section" id="participate">
+  <div class="eyebrow">A good place to begin</div><h2>Three steps toward informed participation</h2>
+  <p class="section-intro">You do not need to know everything at once. Start with reliable information and build your understanding.</p>
+  <div class="steps" style="margin-top:25px">
+    <div class="step"><div class="number">01 / LEARN</div><h3>Understand the system</h3><p>Find out what different public institutions do and how elections are organized.</p></div>
+    <div class="step"><div class="number">02 / CHECK</div><h3>Question what you hear</h3><p>Compare trustworthy sources and look for evidence behind claims and promises.</p></div>
+    <div class="step"><div class="number">03 / PARTICIPATE</div><h3>Make your voice heard</h3><p>Take part in discussions and civic activities, and vote when you are eligible.</p></div>
+  </div>
+</section>
+</main>
+<footer><div class="footer-inner"><div><strong>YOUR VOICE.</strong><p>Learn. Think. Participate.</p></div><p>Independent civic education · Nonpartisan learning resource</p></div></footer>
+</body></html>
